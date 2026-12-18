@@ -1,0 +1,23 @@
+experiment,config,n_qubits,n_layers,grad_variance
+qubit_scaling,HEA + Global Cost (Barren),2,4,0.09515432454077158
+qubit_scaling,HEA + Global Cost (Barren),4,4,0.031597867679291576
+qubit_scaling,HEA + Global Cost (Barren),6,4,0.006812344493982177
+qubit_scaling,HEA + Global Cost (Barren),8,4,0.001120704841923094
+qubit_scaling,HEA + Local Cost (Trainable),2,4,0.14404132173087875
+qubit_scaling,HEA + Local Cost (Trainable),4,4,0.027263315923800234
+qubit_scaling,HEA + Local Cost (Trainable),6,4,0.0054733912518993375
+qubit_scaling,HEA + Local Cost (Trainable),8,4,0.0025658197602344826
+qubit_scaling,Unentangled + Local Cost (Baseline),2,4,0.3603510924215524
+qubit_scaling,Unentangled + Local Cost (Baseline),4,4,0.31225607242009124
+qubit_scaling,Unentangled + Local Cost (Baseline),6,4,0.32319694501095453
+qubit_scaling,Unentangled + Local Cost (Baseline),8,4,0.28623549205506216
+depth_scaling,HEA + Global Cost,6,1,0.11637229995427498
+depth_scaling,HEA + Global Cost,6,2,0.008043582311202726
+depth_scaling,HEA + Global Cost,6,4,0.006812344493982177
+depth_scaling,HEA + Global Cost,6,6,0.006767151318679958
+depth_scaling,HEA + Global Cost,6,8,0.006740065583423341
+depth_scaling,HEA + Local Cost,6,1,2.0733406787629014e-33
+depth_scaling,HEA + Local Cost,6,2,0.009631315271718937
+depth_scaling,HEA + Local Cost,6,4,0.0054733912518993375
+depth_scaling,HEA + Local Cost,6,6,0.007267376009402369
+depth_scaling,HEA + Local Cost,6,8,0.007070947147201795
